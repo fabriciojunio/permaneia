@@ -34,10 +34,10 @@
     "seed": "npx tsx prisma/seed.ts"
   },
   "overrides": {
-    "postcss": "$postcss",
+    "postcss": "^8.5.16",
     "sharp": "^0.35.3",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.8"
+      "minimatch": "^11.0.10"
     },
     "pptxgenjs": {
       "image-size": "^2.0.3"
